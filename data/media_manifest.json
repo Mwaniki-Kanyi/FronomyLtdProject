@@ -1,0 +1,18 @@
+{
+  "assets": [
+    {
+      "id": "aerial_agroforestry_01",
+      "pillar": "agroforestry_coexistence",
+      "file": "data/media/sample_canopy.jpg",
+      "alt_text": "Anonymized aerial view of shaded crops bordered by native forest canopy.",
+      "approved_for_public": true
+    },
+    {
+      "id": "drone_survey_02",
+      "pillar": "drone_tech_breakdown",
+      "file": "data/media/sample_drone_grid.jpg",
+      "alt_text": "Mapping drone flight corridor visualization over mixed farm-forest landscape.",
+      "approved_for_public": true
+    }
+  ]
+}

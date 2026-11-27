@@ -1,0 +1,5 @@
+# Core pipeline, API clients, OPSEC checks, JPEG EXIF stripping, and tests
+# run purely on Python 3.10+ standard library with zero mandatory dependencies.
+
+# Optional: install Pillow if you also process PNG/WebP drone imagery
+# Pillow>=10.0.0

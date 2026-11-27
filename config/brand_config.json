@@ -1,0 +1,64 @@
+{
+  "company_name": "Fronomy Limited",
+  "mission": "Using autonomous drones and AI canopy monitoring to stop illegal logging and protect mixed agricultural-forest small and medium farms.",
+  "brand_voice": [
+    "Grounded, data-backed, optimistic, and farmer-first",
+    "Never sensationalize active enforcement; focus on deterrence, resilience, and coexistence of crops and forest",
+    "Avoid unverified carbon-credit promises or exact farm coordinates"
+  ],
+  "publish_schedule": {
+    "publish_hour_utc": 6,
+    "cooldown_days_per_pillar": 3,
+    "weekday_pillars": {
+      "0": "field_impact",
+      "2": "agroforestry_coexistence",
+      "4": "drone_tech_breakdown",
+      "5": "climate_policy_insight"
+    }
+  },
+  "pillars": {
+    "field_impact": {
+      "label": "Field Impact & Deterrence",
+      "audience": "Climate investors, NGOs, and agricultural cooperatives",
+      "cta": "Partner with Fronomy to protect mixed farm-forest landscapes."
+    },
+    "agroforestry_coexistence": {
+      "label": "Agroforestry & Farm Co-existence",
+      "audience": "Small/medium farm networks and sustainable buyers",
+      "cta": "Healthy shade trees boost soil moisture and crop resilience."
+    },
+    "drone_tech_breakdown": {
+      "label": "Drone & Canopy AI Tech",
+      "audience": "Climate-tech engineers and conservation technologists",
+      "cta": "See how rapid aerial change detection turns patrol hours into minutes."
+    },
+    "climate_policy_insight": {
+      "label": "Deforestation-Free Supply Chains",
+      "audience": "Agri-exporters, ESG leads, and policymakers",
+      "cta": "Verifiable farm-level forest protection helps smallholders stay market-ready."
+    }
+  },
+  "platform_limits": {
+    "linkedin": 2800,
+    "x": 280,
+    "instagram": 2100
+  },
+  "hashtags": {
+    "linkedin": ["#ClimateTech", "#Agroforestry", "#ZeroDeforestation", "#DroneTech", "#SmallholderFarmers"],
+    "x": ["#ClimateTech", "#Agroforestry", "#DroneTech"],
+    "instagram": ["#ClimateTech", "#Agroforestry", "#SaveOurForests", "#SustainableFarming", "#DroneMonitoring"]
+  },
+  "opsec": {
+    "forbidden_terms": [
+      "patrol schedule",
+      "blind spot",
+      "exact location",
+      "title deed",
+      "plot number",
+      "suspect name",
+      "home address",
+      "ranger shift"
+    ],
+    "require_approved_media": true
+  }
+}
